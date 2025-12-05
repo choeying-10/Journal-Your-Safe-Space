@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-const API_URL = 'http://localhost:5000/api'; // Link to your running Node.js server
+const API_URL = 'https://journal-your-safe-space.onrender.com'; 
 
 const Login = ({ auth }) => {
     const [isLogin, setIsLogin] = useState(true);
@@ -27,17 +27,16 @@ const Login = ({ auth }) => {
             const data = await response.json();
 
             if (!response.ok) {
-                // Display error message from the backend
                 setError(data.message || 'An error occurred.');
                 return;
             }
 
             if (isLogin) {
-                auth.login(data.token); // Store JWT and set state
-                navigate('/'); // Redirect to protected JournalSpace
+                auth.login(data.token); 
+                navigate('/'); 
             } else {
                 alert('Signup successful! Please log in.');
-                setIsLogin(true); // Switch to login view
+                setIsLogin(true); 
                 setEmail('');
                 setPassword('');
             }
