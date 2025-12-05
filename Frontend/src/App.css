@@ -1,0 +1,308 @@
+/* Global Reset and Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #FAEFD9; 
+}
+
+/* --- 1. Header and Footer Styling --- */
+.header {
+    background-color: #DAA63E; 
+    color: #FAEFD9;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    height: 60px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    margin:0 20px 0 -10px;
+    color: #FAEFD9;
+}
+.material-symbols-outlined {
+    font-size: 24px;
+    color: white;
+}
+
+
+.title-text {
+    font-size: 40px;
+    color: #FAEFD9;
+    font-family: "Playfair Display", serif;
+    letter-spacing: -1px;
+    
+}
+
+.logout-button {
+    background: transparent;
+    border: 1px solid #FAEFD9;
+    color: white;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+    font-family: "Playfair Display", serif;
+    letter-spacing: 2px;
+}
+
+.logout-button:hover {
+    background-color: #DAA63E; 
+    color: white;
+}
+
+.footer {
+    background-color: #DAA63E; 
+    color: #FAEFD9;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed; 
+    bottom: 0;
+    width: 100%;
+    height: 40px;
+}
+
+/* --- 2. Main Layout (Flexbox for two segments) --- */
+.journal-main {
+    display: flex;
+    height: calc(100vh - 60px - 40px); 
+}
+
+.past-journals-segment {
+    width: 300px; 
+    padding: 20px;
+    background-color: #F8E7CE;
+    overflow-y: auto;
+    border-right: 1px solid #C4A16F;
+    flex-shrink: 0;
+}
+
+.past-journals-segment h3 {
+    font-size: 1em;
+    font-weight: bold;
+    color: #d69513;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.writing-segment {
+    flex-grow: 1; 
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    background-color: #FAEFD9;
+}
+
+/* --- 3. Past Journals List --- */
+.new-entry-button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    background-color: #DAA63E;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.new-entry-button:hover {
+    background-color: #C49237;
+}
+
+.journal-list {
+    list-style: none;
+    padding: 0;
+}
+
+.journal-item {
+    padding: 10px;
+    margin-bottom: 8px;
+    background-color: white;
+    border-radius: 4px;
+    cursor: pointer;
+    border-left: 5px solid transparent;
+    transition: background-color 0.2s, border-left 0.2s;
+    display: flex;
+    flex-direction: column;
+}
+
+.journal-item.active {
+    border-left: 5px solid #DAA63E; 
+    background-color: #FAEFD9;
+}
+
+.journal-item small {
+    color: #888;
+    font-size: 0.8em;
+    margin-top: 3px;
+}
+
+/* --- 4. Writing Area --- */
+.entry-title {
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+    border: none;
+    border-bottom: 2px solid #E0E0E0;
+    outline: none;
+    width: 100%;
+    background-color: transparent; 
+    transition: border-bottom 0.2s;
+}
+
+.entry-title:focus {
+    border-bottom: 2px solid #DAA63E;
+}
+
+.entry-content {
+    flex-grow: 1;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    border-radius: 8px;
+    resize: none;
+    font-size: 1em;
+    line-height: 1.5;
+    background-color: white;
+    transition: border-color 0.2s;
+}
+
+.button-group {
+    display: flex;
+    gap: 10px;
+    margin-top: auto; 
+}
+
+.save-button, .delete-button {
+    padding: 10px 20px;
+    margin-bottom: 40px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: opacity 0.2s;
+    color: white;
+}
+
+.save-button {
+    background-color:#DAA63E;
+    border-radius: 6px;
+}
+
+.delete-button {
+    background-color: #A04040; 
+    color: white;
+    border-radius: 6px;
+}
+
+.delete-button:hover {
+    background-color: #8C3737;
+}
+
+.view-note {
+    color: #888;
+    margin-top: 10px;
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+/* --- LOGIN/SIGNUP PAGE STYLING --- */
+
+/* 1. Container and Layout */
+.login-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #FAEFD9; 
+    padding: 20px;
+}
+
+.login-container h1 {
+    font-family: 'Playfair Display', serif; 
+    color: #DAA63E; 
+    margin-bottom: 30px;
+    font-size: 60px;
+    text-align: center;
+}
+
+.login-form {
+    background-color: white; 
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15); 
+    width: 350px;
+    max-width: 90%;
+}
+
+
+/* 2. Inputs */
+.login-form input[type="email"],
+.login-form input[type="password"] {
+    width: calc(100% - 24px); 
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    font-family: Arial, sans-serif; 
+    transition: border-color 0.2s;
+} 
+
+.login-form input:focus {
+    border-color: #DAA63E; 
+    outline: none;
+    box-shadow: 0 0 0 1px #DAA63E; 
+}
+
+/* 3. Primary Action Button (Login/Sign Up Submission) */
+.login-form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background-color: #DAA63E; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.login-form button[type="submit"]:hover {
+    background-color: #C49237; 
+}
+
+/* 4. Error Message */
+.error-message {
+    color: #A04040; 
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+/* 5. Switch Button (Already have an account? Login) */
+.switch-button {
+    background: none;
+    border: none;
+    padding: 10px 0 0 0;
+    color: #DAA63E; 
+    cursor: pointer;
+    font-size: 0.9em;
+    text-decoration: underline;
+    transition: color 0.2s;
+}
+
+.switch-button:hover {
+    color: #C49237;
+}
