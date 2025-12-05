@@ -2,7 +2,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 
-const API_URL = 'https://journal-your-safe-space.onrender.com'; 
+const API_URL = 'https://journal-your-safe-space.onrender.com/api'; 
 
 const Login = ({ auth }) => {
     const [isLogin, setIsLogin] = useState(true);
