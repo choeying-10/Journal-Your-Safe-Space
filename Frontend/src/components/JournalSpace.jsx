@@ -1,7 +1,7 @@
 // Frontend/src/components/JournalSpace.jsx
 import React, { useState, useEffect } from 'react';
 
-const API_URL = 'http://localhost:5000/api';
+const API_URL = 'https://journal-your-safe-space.onrender.com/api'; 
 
 const JournalSpace = ({ auth }) => {
     const [journals, setJournals] = useState([]);

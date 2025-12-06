@@ -16,7 +16,7 @@ app.use(cors());
 app.use(express.json()); 
 
 // PostgreSQL connection pool
-const pool = new Pool({ connectionString: DATABASE_URL });
+const pool = new Pool({ connectionString: DATABASE_URL, ssl: { rejectUnauthorized: false } });
 
 // --- 2. AUTHENTICATION MIDDLEWARE ---
 
